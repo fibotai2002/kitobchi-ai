@@ -1,0 +1,10 @@
+pandas
+numpy
+sentence-transformers
+faiss-cpu
+streamlit
+scikit-learn
+ipykernel
+aiogram
+groq
+python-dotenv
